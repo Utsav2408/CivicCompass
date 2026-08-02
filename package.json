@@ -91,7 +91,7 @@
     "jsdom": "^26.0.0",
     "lint-staged": "^16.4.0",
     "msw": "^2.13.6",
-    "postcss": "^8.5.12",
+    "postcss": "^8.5.25",
     "prettier": "^3.0.0",
     "tailwindcss": "^4.2.4",
     "tsx": "^4.21.0",
